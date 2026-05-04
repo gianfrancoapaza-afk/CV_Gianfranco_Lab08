@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Solicitud | Gianfranco Apaza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container" style="max-width: 600px; margin-top: 60px;">
+        <div class="contact-form-container" style="background: var(--card-bg); padding: 40px; border-radius: 20px; border: 1px solid var(--secondary);">
+            <h2 style="color: var(--primary); text-align: center; margin-bottom: 30px;">Enviar Solicitud</h2>
+            
+            <form action="confirmacion.html" method="GET">
+                <div class="form-group">
+                    <label>Nombre Completo</label>
+                    <input type="text" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label>Correo Electrónico</label>
+                    <input type="email" name="correo" placeholder="correo@ejemplo.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Tipo de Proyecto</label>
+                    <select name="tipo">
+                        <option>Desarrollo Web</option>
+                        <option>Software a Medida</option>
+                        <option>Automatización</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Mensaje</label>
+                    <textarea name="mensaje" rows="5" placeholder="Cuéntame los detalles..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 10px;">Enviar Formulario</button>
+                <a href="contacto.html" style="display: block; text-align: center; margin-top: 20px; color: #8b949e; text-decoration: none; font-size: 0.9rem;">← Volver atrás</a>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
